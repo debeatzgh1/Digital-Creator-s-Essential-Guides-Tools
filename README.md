@@ -359,7 +359,7 @@
         }
 
         .iframe-shell {
-            width: 100%; height: 120%;
+            width: 120%; height: 140%;
             border: 1px solid var(--border);
             border-radius: 24px; overflow: hidden;
             background: #fff; box-shadow: 0 0 50px rgba(0,0,0,0.5);
