@@ -328,7 +328,7 @@
         /* --- 1. TRANSPARENT FLOATING BUTTON --- */
         #home-trigger {
             position: fixed; bottom: 30px; left: 30px;
-            width: 55px; height: 55px;
+            width: 35px; height: 35px;
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
             border: 1px solid var(--border);
@@ -359,7 +359,7 @@
         }
 
         .iframe-shell {
-            width: 100%; height: 100%;
+            width: 100%; height: 120%;
             border: 1px solid var(--border);
             border-radius: 24px; overflow: hidden;
             background: #fff; box-shadow: 0 0 50px rgba(0,0,0,0.5);
@@ -393,7 +393,7 @@
 
     <div id="home-overlay">
         <div class="flex justify-between items-center mb-4 px-4">
-            <span class="text-[10px] font-black tracking-widest text-cyan-400">DEBEATZGH_HOME // LIVE_VIEW</span>
+            <span class="text-[10px] font-black tracking-widest text-cyan-400">HOME // LIVE_VIEW</span>
             <button onclick="toggleHome()" class="text-gray-500 hover:text-white text-xs font-bold uppercase">
                <i class="fas fa-times mr-1"></i> Close
             </button>
@@ -413,7 +413,7 @@
     </div>
 
     <script>
-        const homeUrl = "https://form.svhrt.com/60f4a0aeedc1993c8c7b3989";
+        const homeUrl = "https://debeatzgh1.github.io/Home-/";
         let lastScrollTop = 0;
 
         // --- 1. AUTO-POPUP LOGIC (Every 6s) ---
