@@ -328,7 +328,7 @@
         /* --- 1. TRANSPARENT FLOATING BUTTON --- */
         #home-trigger {
             position: fixed; bottom: 30px; left: 30px;
-            width: 55px; height: 55px;
+            width: 45px; height: 45px;
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
             border: 1px solid var(--border);
